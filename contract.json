@@ -1,0 +1,22 @@
+{
+  "address": "0x8B58fBdA7B967Ab3144389BB57916287c29dB3Cb",
+  "network": {
+    "name": "Robinhood Chain Mainnet",
+    "chainId": 4663,
+    "rpc": "https://rpc.mainnet.chain.robinhood.com",
+    "explorer": "https://robinhoodchain.blockscout.com/"
+  },
+  "owner": "0x15Cba294260e222F02734400285f0369a44dBB89",
+  "mintPriceWei": "300000000000000",
+  "runtimeSha256": "3651f08dce850c939c0141c69eb517db550ac0d12114d2e5265d786dbf931b0e",
+  "selectors": {
+    "owner": "0x8da5cb5b",
+    "treasury": "0x61d027b3",
+    "MINT_PRICE": "0xc002d23d",
+    "MAX_SUPPLY": "0x32cb6b0c",
+    "MAX_PER_TRANSACTION": "0xcb14eb87",
+    "totalMinted": "0xa2309ff8",
+    "mintOpen": "0x24bbd049",
+    "mint": "0xa0712d68"
+  }
+}
